@@ -161,3 +161,24 @@ section { padding: 72px 0; }
 .site-footer a:hover { color: var(--ink); }
 
 @media (prefers-reduced-motion: reduce) { .blob { animation: none; } .game-card, .btn { transition: none; } }
+
+/* ── studio home ── */
+.hero h1 .rainbow { background: linear-gradient(90deg, #62c84c, #3fc6b0, #5ab4ff, #9b6bff, #ff6fb5, #ff9a3c); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.floaters { position: absolute; inset: 0; pointer-events: none; z-index: -1; }
+.fl { position: absolute; font-size: 2.6rem; width: 76px; height: 76px; display: grid; place-items: center; background: #fff; border-radius: 22px; box-shadow: var(--shadow); animation: float 5s ease-in-out infinite; }
+.fl.f1 { left: 7%; top: 22%; transform: rotate(-8deg); }
+.fl.f2 { right: 8%; top: 18%; animation-delay: .8s; }
+.fl.f3 { left: 13%; bottom: 12%; animation-delay: 1.6s; }
+.fl.f4 { right: 14%; bottom: 14%; animation-delay: 2.4s; }
+.fl.f5 { left: 26%; top: 6%; font-size: 1.8rem; width: 56px; height: 56px; animation-delay: 3.1s; }
+.fl.f6 { right: 27%; top: 4%; font-size: 1.8rem; width: 56px; height: 56px; animation-delay: 3.8s; }
+@keyframes float { 0%, 100% { translate: 0 0; rotate: -4deg; } 50% { translate: 0 -16px; rotate: 4deg; } }
+@media (max-width: 820px) { .fl { opacity: .45; } .fl.f5, .fl.f6 { display: none; } }
+.genres-band { padding: 0 0 20px; }
+.genres { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.genre { font-weight: 800; padding: 10px 20px; border-radius: 999px; background: #fff; box-shadow: var(--shadow); border-bottom: 4px solid var(--c); }
+.about-lead { max-width: 760px; margin: 0 auto 34px; text-align: center; color: var(--ink-soft); font-size: 1.08rem; }
+.contact-card { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; background: linear-gradient(120deg, #2b2a3a, #45406a); color: #fff; border-radius: var(--radius); padding: 36px 40px; box-shadow: var(--shadow); }
+.contact-card h2 { margin: 0 0 6px; font-weight: 900; font-size: 1.8rem; }
+.contact-card p { margin: 0; color: #d6d3ea; }
+@media (prefers-reduced-motion: reduce) { .fl { animation: none; } }
