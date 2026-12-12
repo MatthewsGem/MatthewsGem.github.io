@@ -16,47 +16,74 @@
   });
   setLang(root.dataset.lang || "en");
 
-  /* ── Game list ── */
   var games = window.MG_GAMES || [];
   var statusText = {
-    out:  { en: "Out now",      ko: "출시" },
-    soon: { en: "Coming soon",  ko: "출시 예정" },
+    out:  { en: "Out now",        ko: "출시" },
+    soon: { en: "Coming soon",    ko: "출시 예정" },
     dev:  { en: "In development", ko: "개발 중" }
   };
   function t(obj) {
     return '<span data-l="en">' + obj.en + '</span><span data-l="ko">' + obj.ko + "</span>";
   }
 
+  /* ── Game library (title-screen cards) ── */
   var grid = document.getElementById("collection");
   if (grid) {
     var html = games.map(function (g) {
       return (
-        '<a class="game-card" href="/games/' + g.slug + '/" style="--gem:' + g.color + '">' +
-          '<div class="game-card__shot"><img src="' + g.cover + '" alt="' + g.title + ' screenshot" loading="lazy"></div>' +
-          '<div class="game-card__body">' +
-            '<p class="game-card__status status--' + g.status + '">' + t(statusText[g.status] || statusText.dev) + "</p>" +
+        '<a class="poster" href="/games/' + g.slug + '/" style="--gem:' + g.color + '">' +
+          '<div class="poster__art"><img src="' + g.titleScreen + '" alt="' + g.title + ' title screen" loading="lazy"></div>' +
+          '<div class="poster__body">' +
+            '<p class="poster__status status--' + g.status + '">' + t(statusText[g.status] || statusText.dev) + "</p>" +
             "<h3>" + g.title + "</h3>" +
             "<p>" + t(g.tagline) + "</p>" +
-            '<p class="game-card__meta"><span>' + t(g.genre) + "</span><span>" + g.platforms.join(", ") + "</span></p>" +
+            '<p class="poster__meta"><span>' + t(g.genre) + "</span><span>" + g.platforms.join(", ") + "</span></p>" +
           "</div>" +
         "</a>"
       );
     }).join("");
     html +=
-      '<div class="game-card game-card--next">' +
-        '<svg class="gem-outline" viewBox="0 0 64 60" aria-hidden="true"><path d="M16 4h32l12 15-28 37L4 19z"/><path d="M4 19h56M16 4l8 15 8 37 8-37 8-15M24 19l8-15 8 15"/></svg>' +
-        '<h3>' + t({ en: "Next game", ko: "다음 게임" }) + "</h3>" +
-        "<p>" + t({ en: "A new genre is on the workbench. It shows up here first.", ko: "새로운 장르의 다음 게임을 다듬고 있어요. 공개되면 가장 먼저 이곳에 올라옵니다." }) + "</p>" +
+      '<div class="poster poster--next">' +
+        '<div class="idea">' +
+          '<p class="idea__hand">' + t({ en: "Idea #" + String(games.length + 1).padStart(2, "0"), ko: "아이디어 #" + String(games.length + 1).padStart(2, "0") }) + "</p>" +
+          '<p class="idea__hand idea__hand--big">' + t({ en: "What should be<br>next?", ko: "다음엔 어떤<br>재미를 만들까?" }) + "</p>" +
+        "</div>" +
+        '<div class="poster__body">' +
+          '<p class="poster__status">' + t({ en: "On the workbench", ko: "작업대 위" }) + "</p>" +
+          "<h3>" + t({ en: "Next game", ko: "다음 게임" }) + "</h3>" +
+          "<p>" + t({ en: "A new genre is being prototyped. It shows up here first.", ko: "새로운 장르를 시험 제작하고 있어요. 공개되면 가장 먼저 이곳에 올라옵니다." }) + "</p>" +
+        "</div>" +
       "</div>";
     grid.innerHTML = html;
   }
 
+  /* ── Genre board: fill tiles that already have a game ── */
+  document.querySelectorAll(".genre-tile[data-genre]").forEach(function (tile) {
+    var g = games.filter(function (x) { return x.genreKey === tile.dataset.genre; })[0];
+    if (!g) return;
+    tile.classList.add("is-made");
+    tile.style.setProperty("--gem", g.color);
+    tile.querySelector(".genre-tile__state").innerHTML =
+      '<a href="/games/' + g.slug + '/">' + g.title + "</a>";
+    var img = document.createElement("img");
+    img.src = g.titleScreen; img.alt = ""; img.loading = "lazy";
+    tile.prepend(img);
+  });
+  var made = document.querySelector("[data-made-count]");
+  if (made) {
+    var kinds = {};
+    games.forEach(function (g) { kinds[g.genreKey] = 1; });
+    made.textContent = Object.keys(kinds).length;
+  }
+
+  /* ── Footer game links ── */
   document.querySelectorAll("[data-game-links]").forEach(function (nav) {
     nav.innerHTML = games.map(function (g) {
       return '<a href="/games/' + g.slug + '/">' + g.title + "</a>";
     }).join("");
   });
 
-  var year = document.querySelectorAll("[data-year]");
-  year.forEach(function (el) { el.textContent = new Date().getFullYear(); });
+  document.querySelectorAll("[data-year]").forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
 })();
