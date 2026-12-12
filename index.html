@@ -1,12 +1,97 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MatthewGem</title>
+  <title>MatthewGem — Bite-sized games, big smiles</title>
+  <meta name="description" content="MatthewGem makes cheerful, easy-to-pick-up mobile games. Home of Slime Rush.">
+  <meta property="og:title" content="MatthewGem">
+  <meta property="og:description" content="Bite-sized games, big smiles. Home of Slime Rush.">
+  <meta property="og:image" content="https://matthewgem.github.io/assets/img/slimerush/gates.jpg">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-  <h1>안녕하세요, MatthewGem입니다</h1>
-  <p>GitHub Pages로 만든 개인 사이트입니다.</p>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="">MatthewGem</a>
+      <nav class="nav">
+        <a href="/#games">Games</a>
+        <a href="/#about">About</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="blobs" aria-hidden="true">
+        <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+      </div>
+      <div class="wrap">
+        <span class="eyebrow">Indie mobile games</span>
+        <h1>Bite-sized games,<br><span class="g">big</span> <span class="b">smiles.</span></h1>
+        <p class="lead">MatthewGem makes cheerful, easy-to-pick-up games you can play in a minute — and keep coming back to.<br>한 판은 짧게, 재미는 오래 가는 게임을 만듭니다.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="/games/slimerush/">Play Slime Rush →</a>
+          <a class="btn btn-ghost" href="#games">See all games</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="games">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Our Games</h2>
+          <p>게임 목록</p>
+        </div>
+        <div class="games">
+          <a class="game-card" href="/games/slimerush/">
+            <div class="shot">
+              <img src="/assets/img/slimerush/gates.jpg" alt="Slime Rush gameplay: a slime crowd running through number gates">
+              <img src="/assets/img/slimerush/boss-laser.jpg" alt="Slime Rush boss fight">
+            </div>
+            <div class="body">
+              <h3>Slime Rush</h3>
+              <p>Grow a bouncing army of slimes, pick your team of powers, and blast through to the boss!</p>
+              <div class="tags"><span class="tag new">New</span><span class="tag">Runner</span><span class="tag">Android</span></div>
+            </div>
+          </a>
+          <div class="game-card soon">
+            <div>
+              <div class="q">?</div>
+              <p><b>Next game in the works</b><br>다음 게임을 준비하고 있어요</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>What we make</h2>
+          <p>MatthewGem이 만드는 게임</p>
+        </div>
+        <div class="about">
+          <div class="item"><div class="icon">⚡</div><h3>Quick to play</h3><p>One run takes about a minute. Perfect for a coffee break.</p></div>
+          <div class="item"><div class="icon">🎨</div><h3>Bright &amp; cute</h3><p>Squishy characters, juicy effects and plenty of happy little moments.</p></div>
+          <div class="item"><div class="icon">🧠</div><h3>Easy to learn, fun to master</h3><p>Simple one-finger controls with real choices to make.</p></div>
+          <div class="item"><div class="icon">🤝</div><h3>Fair to players</h3><p>Ads are optional rewards, and your privacy choices are always respected.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 MatthewGem</span>
+      <nav>
+        <a href="/games/slimerush/">Slime Rush</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/privacy/#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
