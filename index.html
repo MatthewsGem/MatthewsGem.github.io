@@ -1,124 +1,213 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MatthewsGem — Games of every kind</title>
-  <meta name="description" content="MatthewsGem is an indie studio making games of every kind — casual, action, puzzle and more.">
-  <meta property="og:title" content="MatthewsGem">
-  <meta property="og:description" content="An indie studio making games of every kind.">
+  <title>MatthewsGem | Independent game studio</title>
+  <meta name="description" content="MatthewsGem is a small independent game studio making games of every kind: runners, puzzles, arcade and more. Home of Slime Rush.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://matthewsgem.github.io/">
+  <meta property="og:title" content="MatthewsGem | Independent game studio">
+  <meta property="og:description" content="A small studio making games of every kind, each one polished like a gem.">
   <meta property="og:image" content="https://matthewsgem.github.io/assets/img/slimerush/gates.jpg">
+  <meta name="theme-color" content="#F4F2FB">
   <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css">
+  <script>(function(){var l;try{l=localStorage.getItem("mg-lang")}catch(e){}if(!l)l=(navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en";document.documentElement.dataset.lang=l;document.documentElement.lang=l;})();</script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="/"><img src="/assets/logo.svg" alt="">MatthewsGem</a>
-      <nav class="nav">
-        <a href="/#games">Games</a>
-        <a href="/#about">About</a>
-        <a href="/#contact">Contact</a>
-        <a href="/privacy/">Privacy</a>
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="MatthewsGem"><span>MatthewsGem</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#games"><span data-l="en">Games</span><span data-l="ko">게임</span></a>
+        <a href="#studio"><span data-l="en">Studio</span><span data-l="ko">스튜디오</span></a>
+        <a href="#contact"><span data-l="en">Contact</span><span data-l="ko">문의</span></a>
       </nav>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-set="en" aria-pressed="true">EN</button>
+        <button type="button" data-set="ko" aria-pressed="false">한국어</button>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="main">
+    <!-- ── Hero ── -->
     <section class="hero">
-      <div class="floaters" aria-hidden="true">
-        <span class="fl f1">🎮</span><span class="fl f2">🧩</span><span class="fl f3">⚔️</span>
-        <span class="fl f4">🚀</span><span class="fl f5">🎲</span><span class="fl f6">🏆</span>
-      </div>
       <div class="wrap">
-        <span class="eyebrow">Indie game studio</span>
-        <h1>We make games<br>of <span class="rainbow">every kind.</span></h1>
-        <p class="lead">Casual, action, puzzle, arcade — MatthewsGem builds games across many genres, each polished like a little gem.<br>캐주얼부터 액션, 퍼즐, 아케이드까지 — 장르를 가리지 않고 다양한 게임을 만듭니다.</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="#games">Explore our games →</a>
-          <a class="btn btn-ghost" href="#about">About the studio</a>
+        <div>
+          <h1>
+            <span data-l="en">Games of <span class="cut">every cut.</span></span>
+            <span data-l="ko">장르마다 <span class="cut">다르게 빛나는</span>게임.</span>
+          </h1>
+          <p class="lead">
+            <span data-l="en">MatthewsGem is a small independent studio. A fast runner this season, a puzzle or rhythm game the next. The genre changes every time. The care we put into each one doesn't.</span>
+            <span data-l="ko">MatthewsGem은 작은 인디 게임 스튜디오입니다. 이번엔 속도감 있는 러너, 다음엔 퍼즐이나 리듬 게임. 장르는 매번 달라져도, 한 게임 한 게임 정성껏 다듬는 방식은 변하지 않습니다.</span>
+          </p>
+          <div class="btn-row">
+            <a class="btn btn--solid" href="#games"><span data-l="en">See all games</span><span data-l="ko">게임 둘러보기</span></a>
+            <a class="btn btn--line" href="/games/slimerush/"><span data-l="en">Meet Slime Rush</span><span data-l="ko">슬라임 러시 보기</span></a>
+          </div>
+        </div>
+
+        <figure class="gem-wrap" style="margin:0">
+          <svg class="gem" viewBox="-12 -12 624 568" role="img" aria-label="A cut gem whose facets show scenes from Slime Rush">
+            <defs>
+              <pattern id="shot-a" patternContentUnits="objectBoundingBox" width="1" height="1">
+                <image href="/assets/img/slimerush/gates.jpg" width="1" height="1" preserveAspectRatio="xMidYMid slice"/>
+              </pattern>
+              <pattern id="shot-b" patternContentUnits="objectBoundingBox" width="1" height="1">
+                <image href="/assets/img/slimerush/boss-laser.jpg" width="1" height="1" preserveAspectRatio="xMidYMid slice"/>
+              </pattern>
+            </defs>
+            <g>
+              <!-- crown -->
+              <polygon class="facet" points="20,200 150,40 160,200" fill="#FF8FA3"/>
+              <polygon class="facet" points="150,40 250,40 160,200" fill="#FFD36E"/>
+              <polygon class="facet" points="250,40 300,200 160,200" fill="#FFB21A"/>
+              <polygon class="facet" points="250,40 350,40 300,200" fill="#FFFFFF"/>
+              <polygon class="facet" points="350,40 440,200 300,200" fill="#8EE6B8"/>
+              <polygon class="facet" points="350,40 450,40 440,200" fill="#B9A3FF"/>
+              <polygon class="facet" points="450,40 580,200 440,200" fill="#6D3DF5"/>
+              <!-- pavilion -->
+              <polygon class="facet" points="20,200 160,200 300,540" fill="#FF4867"/>
+              <polygon class="facet" points="160,200 300,200 300,540" fill="url(#shot-a)"/>
+              <polygon class="facet" points="300,200 440,200 300,540" fill="url(#shot-b)"/>
+              <polygon class="facet" points="440,200 580,200 300,540" fill="#2E8BFF"/>
+            </g>
+            <path class="shine" d="M118 88 L 82 134"/>
+          </svg>
+          <figcaption class="gem-caption">
+            <span data-l="en">Facets cut from <a href="/games/slimerush/">Slime Rush</a>, our newest game</span>
+            <span data-l="ko">최신작 <a href="/games/slimerush/">슬라임 러시</a>의 장면들로 깎은 보석</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ── Featured game ── -->
+    <section class="feature-band" style="--gem:#17B26A" aria-labelledby="featured-title">
+      <div class="wrap">
+        <div>
+          <p class="kicker"><span data-l="en">Our newest game</span><span data-l="ko">MatthewsGem 최신작</span></p>
+          <h2 id="featured-title">Slime<br>Rush</h2>
+          <p class="pitch">
+            <span data-l="en">Swipe a squishy crowd of slimes through number gates, collect colored powers, and grow big enough to take down the boss waiting at the end of every stage.</span>
+            <span data-l="ko">숫자 문을 지나며 말랑한 슬라임 군단을 불리고, 색색의 능력을 모아 조합하세요. 스테이지 끝에서 기다리는 보스를 쓰러뜨릴 만큼 커져야 합니다.</span>
+          </p>
+          <dl class="facts">
+            <div><dt><span data-l="en">Genre</span><span data-l="ko">장르</span></dt><dd><span data-l="en">Runner</span><span data-l="ko">러너</span></dd></div>
+            <div><dt><span data-l="en">Platform</span><span data-l="ko">플랫폼</span></dt><dd>Android</dd></div>
+            <div><dt><span data-l="en">Price</span><span data-l="ko">가격</span></dt><dd><span data-l="en">Free</span><span data-l="ko">무료</span></dd></div>
+          </dl>
+          <div class="btn-row">
+            <span class="btn btn--solid" aria-disabled="true"><span data-l="en">Coming soon on Google Play</span><span data-l="ko">Google Play 출시 예정</span></span>
+            <a class="btn btn--line" href="/games/slimerush/"><span data-l="en">Game details</span><span data-l="ko">게임 자세히 보기</span></a>
+          </div>
+        </div>
+        <div class="phones" aria-hidden="true">
+          <div class="phone"><img src="/assets/img/slimerush/swarm.jpg" alt=""></div>
+          <div class="phone"><img src="/assets/img/slimerush/gates.jpg" alt=""></div>
+          <div class="phone"><img src="/assets/img/slimerush/boss-laser.jpg" alt=""></div>
         </div>
       </div>
     </section>
 
-    <section class="genres-band" aria-label="Genres">
-      <div class="wrap genres">
-        <span class="genre" style="--c:#62c84c">Casual</span>
-        <span class="genre" style="--c:#ff6fb5">Action</span>
-        <span class="genre" style="--c:#5ab4ff">Puzzle</span>
-        <span class="genre" style="--c:#ffc628">Arcade</span>
-        <span class="genre" style="--c:#9b6bff">Runner</span>
-        <span class="genre" style="--c:#ff9a3c">Strategy</span>
-        <span class="genre" style="--c:#3fc6b0">Rhythm</span>
+    <!-- ── Collection ── -->
+    <section class="section" id="games">
+      <div class="wrap">
+        <div class="section-head">
+          <h2><span data-l="en">The collection</span><span data-l="ko">게임 라이브러리</span></h2>
+          <p>
+            <span data-l="en">Every game we've released or are building. Each new one gets a place here.</span>
+            <span data-l="ko">출시했거나 만들고 있는 게임을 모두 모았습니다. 새 게임이 나오면 이곳에 하나씩 추가됩니다.</span>
+          </p>
+        </div>
+        <div class="collection" id="collection"></div>
       </div>
     </section>
 
-    <section id="games">
+    <!-- ── Studio ── -->
+    <section class="section studio" id="studio">
       <div class="wrap">
-        <div class="section-title">
-          <h2>Our Games</h2>
-          <p>게임 목록</p>
+        <div>
+          <h2 style="font-size:1.1rem;margin-bottom:24px;color:#B9B3D3"><span data-l="en">The studio</span><span data-l="ko">스튜디오 소개</span></h2>
+          <p class="statement">
+            <span data-l="en">We're a small studio that won't settle on one genre. Every game starts from a fresh idea, then gets cut and polished until it feels right in your hands.</span>
+            <span data-l="ko">한 가지 장르에 머무르지 않는 작은 스튜디오입니다. 매번 새로운 아이디어에서 출발해, 손에 쥐었을 때 기분 좋은 게임이 될 때까지 깎고 다듬습니다.</span>
+          </p>
         </div>
-        <div class="games">
-          <a class="game-card" href="/games/slimerush/">
-            <div class="shot">
-              <img src="/assets/img/slimerush/gates.jpg" alt="Slime Rush gameplay: a slime crowd running through number gates">
-              <img src="/assets/img/slimerush/boss-laser.jpg" alt="Slime Rush boss fight">
-            </div>
-            <div class="body">
-              <h3>Slime Rush</h3>
-              <p>Grow a bouncing army of slimes, pick your team of powers, and blast through to the boss!</p>
-              <div class="tags"><span class="tag new">New</span><span class="tag">Runner</span><span class="tag">Android</span></div>
-            </div>
-          </a>
-          <div class="game-card soon">
+        <ul class="principles">
+          <li>
+            <svg viewBox="0 0 64 60" aria-hidden="true"><path d="M16 4h32l12 15-28 37L4 19z" fill="#FF4867"/></svg>
             <div>
-              <div class="q">?</div>
-              <p><b>More games on the way</b><br>새로운 장르의 다음 게임을 준비하고 있어요</p>
+              <h3><span data-l="en">A new genre every time</span><span data-l="ko">매번 새로운 장르</span></h3>
+              <p><span data-l="en">No single formula. Each game explores a different genre and a different idea.</span><span data-l="ko">정해진 공식은 없습니다. 게임마다 다른 장르, 다른 아이디어에 도전합니다.</span></p>
             </div>
-          </div>
-        </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 64 60" aria-hidden="true"><path d="M16 4h32l12 15-28 37L4 19z" fill="#FFB21A"/></svg>
+            <div>
+              <h3><span data-l="en">Easy to start, hard to put down</span><span data-l="ko">쉽게 시작, 오래 즐기기</span></h3>
+              <p><span data-l="en">Controls you understand in seconds, with depth that keeps you coming back.</span><span data-l="ko">몇 초면 익히는 조작, 그리고 다시 찾게 만드는 깊이.</span></p>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 64 60" aria-hidden="true"><path d="M16 4h32l12 15-28 37L4 19z" fill="#17B26A"/></svg>
+            <div>
+              <h3><span data-l="en">Polished down to the details</span><span data-l="ko">작은 부분까지 다듬기</span></h3>
+              <p><span data-l="en">Juicy feedback, bright visuals and smooth play on everyday phones.</span><span data-l="ko">손맛 있는 피드백, 선명한 그래픽, 평범한 휴대폰에서도 매끄러운 플레이.</span></p>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 64 60" aria-hidden="true"><path d="M16 4h32l12 15-28 37L4 19z" fill="#2E8BFF"/></svg>
+            <div>
+              <h3><span data-l="en">Fair to players</span><span data-l="ko">이용자를 존중하기</span></h3>
+              <p><span data-l="en">Ads stay optional, and your privacy choices are always respected.</span><span data-l="ko">광고는 선택 사항이고, 개인정보에 대한 선택은 언제나 존중합니다.</span></p>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section id="about">
+    <!-- ── Contact ── -->
+    <section class="section contact" id="contact">
       <div class="wrap">
-        <div class="section-title">
-          <h2>About MatthewsGem</h2>
-          <p>스튜디오 소개</p>
+        <div>
+          <h2><span data-l="en">Say hello.</span><span data-l="ko">연락 주세요.</span></h2>
+          <p>
+            <span data-l="en">Feedback, bug reports, press or partnerships, all in one inbox. We read every message.</span>
+            <span data-l="ko">피드백, 버그 제보, 취재와 제휴 문의 모두 한 곳으로 보내주세요. 보내주신 메일은 모두 읽고 있습니다.</span>
+          </p>
         </div>
-        <p class="about-lead">MatthewsGem is a small independent studio. We love trying new ideas, so every game we make is a little different — a fast arcade runner one day, a brain-teasing puzzle or a rhythm game the next. What stays the same is how we make them.<br><br>MatthewsGem은 새로운 아이디어를 좋아하는 작은 인디 스튜디오입니다. 게임마다 장르는 달라도, 만드는 원칙은 같습니다.</p>
-        <div class="about">
-          <div class="item"><div class="icon">🌈</div><h3>Many genres</h3><p>We don't stick to one formula. Each game explores a new genre and a new idea. 다양한 장르에 도전합니다.</p></div>
-          <div class="item"><div class="icon">⚡</div><h3>Easy to start</h3><p>Simple controls you get in seconds, with depth that keeps you playing. 쉽게 시작하고 오래 즐기는 게임.</p></div>
-          <div class="item"><div class="icon">💎</div><h3>Polished with care</h3><p>Juicy feedback, bright visuals and smooth play on everyday phones. 작은 부분까지 다듬습니다.</p></div>
-          <div class="item"><div class="icon">🤝</div><h3>Fair to players</h3><p>Ads stay optional, and your privacy choices are always respected. 이용자를 존중합니다.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="wrap">
-        <div class="contact-card">
-          <div>
-            <h2>Get in touch</h2>
-            <p>Feedback, bug reports, partnership — we'd love to hear from you.<br>문의·제안·버그 제보는 언제든 환영합니다.</p>
-          </div>
-          <a class="btn btn-primary" href="mailto:cs.matthewsgem@gmail.com">cs.matthewsgem@gmail.com</a>
-        </div>
+        <a class="mail" href="mailto:cs.matthewsgem@gmail.com">cs.matthewsgem@gmail.com</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© 2026 MatthewsGem</span>
-      <nav>
-        <a href="/games/slimerush/">Slime Rush</a>
-        <a href="/privacy/">Privacy Policy</a>
-        <a href="/#contact">Contact</a>
-      </nav>
+      <div>
+        <a class="brand" href="/"><img src="/assets/logo.svg" alt=""><span>MatthewsGem</span></a>
+        <p><span data-l="en">Independent game studio.</span><span data-l="ko">인디 게임 스튜디오.</span> © <span data-year>2026</span> MatthewsGem</p>
+      </div>
+      <div>
+        <h4><span data-l="en">Games</span><span data-l="ko">게임</span></h4>
+        <nav data-game-links aria-label="Games"></nav>
+      </div>
+      <div>
+        <h4><span data-l="en">Studio</span><span data-l="ko">스튜디오</span></h4>
+        <nav aria-label="Studio">
+          <a href="/#studio"><span data-l="en">About</span><span data-l="ko">소개</span></a>
+          <a href="/#contact"><span data-l="en">Contact</span><span data-l="ko">문의</span></a>
+          <a href="/privacy/"><span data-l="en">Privacy Policy</span><span data-l="ko">개인정보처리방침</span></a>
+        </nav>
+      </div>
     </div>
   </footer>
+
+  <script src="/assets/games.js"></script>
+  <script src="/assets/site.js"></script>
 </body>
 </html>
