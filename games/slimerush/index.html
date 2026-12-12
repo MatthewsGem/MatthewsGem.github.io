@@ -1,108 +1,167 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Slime Rush — MatthewsGem</title>
-  <meta name="description" content="Slime Rush: grow a bouncing army of slimes, choose your team of powers and blast through to the boss.">
-  <meta property="og:title" content="Slime Rush">
-  <meta property="og:description" content="Grow a bouncing army of slimes, choose your powers, beat the boss!">
+  <title>Slime Rush | MatthewsGem</title>
+  <meta name="description" content="Slime Rush: grow a bouncing army of slimes, choose your team of powers and blast through to the boss. A runner game by MatthewsGem for Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://matthewsgem.github.io/games/slimerush/">
+  <meta property="og:title" content="Slime Rush | MatthewsGem">
+  <meta property="og:description" content="Grow a bouncing army of slimes, choose your powers, beat the boss.">
   <meta property="og:image" content="https://matthewsgem.github.io/assets/img/slimerush/gates.jpg">
+  <meta name="theme-color" content="#17B26A">
   <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css">
+  <script>(function(){var l;try{l=localStorage.getItem("mg-lang")}catch(e){}if(!l)l=(navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en";document.documentElement.dataset.lang=l;document.documentElement.lang=l;})();</script>
 </head>
-<body>
+<body style="--gem:#17B26A">
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="/"><img src="/assets/logo.svg" alt="">MatthewsGem</a>
-      <nav class="nav">
-        <a href="/#games" aria-current="page">Games</a>
-        <a href="/#about">About</a>
-        <a href="/privacy/">Privacy</a>
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="MatthewsGem"><span>MatthewsGem</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/#games" aria-current="page"><span data-l="en">Games</span><span data-l="ko">게임</span></a>
+        <a href="/#studio"><span data-l="en">Studio</span><span data-l="ko">스튜디오</span></a>
+        <a href="/#contact"><span data-l="en">Contact</span><span data-l="ko">문의</span></a>
       </nav>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-set="en" aria-pressed="true">EN</button>
+        <button type="button" data-set="ko" aria-pressed="false">한국어</button>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="game-hero">
-      <div class="wrap grid">
+      <div class="wrap">
         <div>
-          <span class="eyebrow">Runner · Casual</span>
-          <h1><span class="g">Slime</span> <span class="b">Rush</span></h1>
-          <p class="lead">Swipe to steer a squishy crowd of slimes through number gates, collect colorful powers, and grow big enough to beat the boss at the end of every stage.<br><br>숫자 문을 지나며 슬라임 군단을 키우고, 능력을 골라 조합해서 보스를 물리치세요!</p>
-          <div class="btn-row" style="justify-content:flex-start">
-            <span class="btn btn-primary" aria-disabled="true">Coming soon on Google Play</span>
-            <a class="btn btn-ghost" href="#features">Learn more</a>
+          <p class="crumbs"><a href="/#games"><span data-l="en">All games</span><span data-l="ko">전체 게임</span></a></p>
+          <h1>Slime<br>Rush</h1>
+          <p class="pitch">
+            <span data-l="en">Swipe a squishy crowd of slimes through number gates, collect colored powers, and grow big enough to beat the boss at the end of every stage.</span>
+            <span data-l="ko">숫자 문을 지나며 슬라임 군단을 키우고, 색색의 능력을 골라 조합해서 스테이지 끝의 보스를 물리치세요.</span>
+          </p>
+          <dl class="facts">
+            <div><dt><span data-l="en">Genre</span><span data-l="ko">장르</span></dt><dd><span data-l="en">Runner</span><span data-l="ko">러너</span></dd></div>
+            <div><dt><span data-l="en">Platform</span><span data-l="ko">플랫폼</span></dt><dd>Android</dd></div>
+            <div><dt><span data-l="en">Price</span><span data-l="ko">가격</span></dt><dd><span data-l="en">Free</span><span data-l="ko">무료</span></dd></div>
+          </dl>
+          <div class="btn-row">
+            <span class="btn btn--solid" aria-disabled="true" style="box-shadow:4px 4px 0 var(--white)"><span data-l="en">Coming soon on Google Play</span><span data-l="ko">Google Play 출시 예정</span></span>
+            <a class="btn btn--line" href="#features"><span data-l="en">What's inside</span><span data-l="ko">게임 특징 보기</span></a>
           </div>
         </div>
-        <div class="phone"><img src="/assets/img/slimerush/gates.jpg" alt="Slime Rush: slime crowd running toward number gates"></div>
+        <div class="phones" aria-hidden="true">
+          <div class="phone"><img src="/assets/img/slimerush/combo.jpg" alt=""></div>
+          <div class="phone"><img src="/assets/img/slimerush/gates.jpg" alt=""></div>
+          <div class="phone"><img src="/assets/img/slimerush/skins.jpg" alt=""></div>
+        </div>
       </div>
     </section>
 
-    <section id="features">
+    <section class="section" id="features">
       <div class="wrap">
-        <div class="section-title">
-          <h2>Why you'll love it</h2>
-          <p>게임 특징</p>
+        <div class="section-head">
+          <h2><span data-l="en">Why you'll love it</span><span data-l="ko">이런 재미가 있어요</span></h2>
+          <p><span data-l="en">One-minute runs that are easy to start and hard to put down.</span><span data-l="ko">1분이면 한 판, 쉽게 시작해서 계속 하게 되는 게임.</span></p>
         </div>
         <div class="features">
-          <div class="feature" style="--c:#62c84c"><div class="icon">🟢</div><h3>Grow your slime army</h3><p>Pick the right gates — +, ×2 — and watch your crowd swell into hundreds of bouncing slimes.</p></div>
-          <div class="feature" style="--c:#ff6fb5"><div class="icon">🎯</div><h3>Choose your team of 3</h3><p>Gun, Bomb, Laser, Spread, Magic, Rocket, Fire, Ice… Pick three powers each run and level them up.</p></div>
-          <div class="feature" style="--c:#9b6bff"><div class="icon">👑</div><h3>Epic boss fights</h3><p>Dodge ink walls and rage attacks, then finish the boss with everything you've got.</p></div>
-          <div class="feature" style="--c:#ffc628"><div class="icon">🔥</div><h3>Combos &amp; boost dashes</h3><p>Chain kills for huge combos and dash forward after every great gate.</p></div>
-          <div class="feature" style="--c:#5ab4ff"><div class="icon">🎩</div><h3>20 cute skins</h3><p>Crowns, wings, crystals, ghosts and more — even skins that change your slimes' shape.</p></div>
-          <div class="feature" style="--c:#ff9a3c"><div class="icon">⏱️</div><h3>One-minute runs</h3><p>Short, punchy stages that are easy to start and hard to put down.</p></div>
+          <div>
+            <svg class="swatch" viewBox="0 0 64 60" aria-hidden="true"><path d="M16 4h32l12 15-28 37L4 19z" fill="#17B26A"/></svg>
+            <h3><span data-l="en">Grow your slime army</span><span data-l="ko">슬라임 군단 키우기</span></h3>
+            <p><span data-l="en">Pick the right gates, +45 or ×2, and watch your crowd swell into hundreds of bouncing slimes.</span><span data-l="ko">+45, ×2 같은 좋은 문을 골라 지나가면 슬라임이 수백 마리로 불어납니다.</span></p>
+          </div>
+          <div>
+            <svg class="swatch" viewBox="0 0 64 60" aria-hidden="true"><path d="M16 4h32l12 15-28 37L4 19z" fill="#FF4867"/></svg>
+            <h3><span data-l="en">Choose your team of three</span><span data-l="ko">나만의 능력 3종 조합</span></h3>
+            <p><span data-l="en">Gun, Bomb, Laser, Spread, Magic, Rocket, Fire, Ice. Pick three powers each run and level them up.</span><span data-l="ko">총, 폭탄, 레이저, 확산, 마법, 로켓, 불, 얼음 중 세 가지를 골라 레벨업하세요.</span></p>
+          </div>
+          <div>
+            <svg class="swatch" viewBox="0 0 64 60" aria-hidden="true"><path d="M16 4h32l12 15-28 37L4 19z" fill="#6D3DF5"/></svg>
+            <h3><span data-l="en">Boss at every finish line</span><span data-l="ko">결승선의 보스전</span></h3>
+            <p><span data-l="en">Dodge ink walls and rage attacks, then finish the boss with everything you've got.</span><span data-l="ko">잉크 벽과 분노 공격을 피하고, 모은 힘을 전부 쏟아 보스를 쓰러뜨리세요.</span></p>
+          </div>
+          <div>
+            <svg class="swatch" viewBox="0 0 64 60" aria-hidden="true"><path d="M16 4h32l12 15-28 37L4 19z" fill="#FFB21A"/></svg>
+            <h3><span data-l="en">Combos and boost dashes</span><span data-l="ko">콤보와 부스트 대시</span></h3>
+            <p><span data-l="en">Chain kills into huge combos and dash forward after every great gate.</span><span data-l="ko">연속 처치로 콤보를 쌓고, 좋은 문을 지날 때마다 앞으로 질주합니다.</span></p>
+          </div>
+          <div>
+            <svg class="swatch" viewBox="0 0 64 60" aria-hidden="true"><path d="M16 4h32l12 15-28 37L4 19z" fill="#2E8BFF"/></svg>
+            <h3><span data-l="en">20 skins to collect</span><span data-l="ko">모으는 재미, 스킨 20종</span></h3>
+            <p><span data-l="en">Crowns, wings, crystals, ghosts and more, including skins that change your slimes' shape.</span><span data-l="ko">왕관, 날개, 크리스탈, 유령까지. 슬라임 모양이 바뀌는 스킨도 있어요.</span></p>
+          </div>
+          <div>
+            <svg class="swatch" viewBox="0 0 64 60" aria-hidden="true"><path d="M16 4h32l12 15-28 37L4 19z" fill="#FF8FA3"/></svg>
+            <h3><span data-l="en">One-minute runs</span><span data-l="ko">1분 스테이지</span></h3>
+            <p><span data-l="en">Short, punchy stages that fit into any spare minute.</span><span data-l="ko">짧고 화끈한 스테이지라 잠깐 쉬는 시간에도 딱 맞습니다.</span></p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="section-title wrap">
-        <h2>Screenshots</h2>
-        <p>스크린샷</p>
+    <section aria-labelledby="shots-title">
+      <div class="wrap section-head" style="margin-bottom:24px">
+        <h2 id="shots-title"><span data-l="en">Screenshots</span><span data-l="ko">스크린샷</span></h2>
       </div>
-      <div class="gallery">
-        <figure><img src="/assets/img/slimerush/start.jpg" alt="Start screen with upgrades" loading="lazy"><figcaption>Upgrade &amp; start</figcaption></figure>
-        <figure><img src="/assets/img/slimerush/gates.jpg" alt="Choosing gates" loading="lazy"><figcaption>Pick the best gate</figcaption></figure>
-        <figure><img src="/assets/img/slimerush/combo.jpg" alt="Fire power and combo" loading="lazy"><figcaption>Power up &amp; combo</figcaption></figure>
-        <figure><img src="/assets/img/slimerush/swarm.jpg" alt="Slime crowd fighting enemies" loading="lazy"><figcaption>Battle the ink army</figcaption></figure>
-        <figure><img src="/assets/img/slimerush/boss-laser.jpg" alt="Boss fight with lasers" loading="lazy"><figcaption>Take on the boss</figcaption></figure>
-        <figure><img src="/assets/img/slimerush/boss-down.jpg" alt="Boss defeated" loading="lazy"><figcaption>Boss down!</figcaption></figure>
-        <figure><img src="/assets/img/slimerush/skins.jpg" alt="Skin shop" loading="lazy"><figcaption>Collect skins</figcaption></figure>
+      <div class="strip" tabindex="0" aria-label="Screenshots, scroll sideways">
+        <figure><img src="/assets/img/slimerush/start.jpg" alt="Start screen with upgrades" loading="lazy"><figcaption><span data-l="en">Upgrade and start</span><span data-l="ko">업그레이드하고 출발</span></figcaption></figure>
+        <figure><img src="/assets/img/slimerush/gates.jpg" alt="Choosing number gates" loading="lazy"><figcaption><span data-l="en">Pick the best gate</span><span data-l="ko">가장 좋은 문 고르기</span></figcaption></figure>
+        <figure><img src="/assets/img/slimerush/combo.jpg" alt="Fire power and combo" loading="lazy"><figcaption><span data-l="en">Power up and combo</span><span data-l="ko">능력 강화와 콤보</span></figcaption></figure>
+        <figure><img src="/assets/img/slimerush/swarm.jpg" alt="Slime crowd fighting the ink army" loading="lazy"><figcaption><span data-l="en">Battle the ink army</span><span data-l="ko">잉크 군단과의 전투</span></figcaption></figure>
+        <figure><img src="/assets/img/slimerush/boss-laser.jpg" alt="Boss fight with lasers" loading="lazy"><figcaption><span data-l="en">Take on the boss</span><span data-l="ko">보스에 도전</span></figcaption></figure>
+        <figure><img src="/assets/img/slimerush/boss-down.jpg" alt="Boss defeated" loading="lazy"><figcaption><span data-l="en">Boss down</span><span data-l="ko">보스 격파</span></figcaption></figure>
+        <figure><img src="/assets/img/slimerush/skins.jpg" alt="Skin shop" loading="lazy"><figcaption><span data-l="en">Collect skins</span><span data-l="ko">스킨 수집</span></figcaption></figure>
       </div>
     </section>
 
-    <section>
+    <section class="section">
       <div class="wrap">
-        <div class="section-title">
-          <h2>How to play</h2>
-          <p>플레이 방법</p>
+        <div class="section-head">
+          <h2><span data-l="en">How to play</span><span data-l="ko">플레이 방법</span></h2>
         </div>
-        <ol class="how">
-          <li><b>Swipe left and right</b><span>Steer your slimes into the gates that make your crowd bigger. 좌우로 밀어 좋은 문으로!</span></li>
-          <li><b>Collect colored slimes</b><span>Each color is a power. Build a team of three and level them up. 색 슬라임 = 능력, 3종을 골라 키우세요.</span></li>
-          <li><b>Avoid the traps</b><span>Saws, barricades and rushers will cost you slimes. 함정과 돌진병을 조심하세요.</span></li>
-          <li><b>Beat the boss</b><span>Survive its attacks and blast it down to clear the stage. 보스를 쓰러뜨리면 클리어!</span></li>
+        <ol class="steps">
+          <li><b><span data-l="en">Swipe left and right</span><span data-l="ko">좌우로 밀기</span></b><span><span data-l="en">Steer your slimes into the gates that make your crowd bigger.</span><span data-l="ko">슬라임을 숫자가 커지는 문 쪽으로 이끄세요.</span></span></li>
+          <li><b><span data-l="en">Collect colored slimes</span><span data-l="ko">색 슬라임 모으기</span></b><span><span data-l="en">Each color is a power. Build a team of three and level them up.</span><span data-l="ko">색마다 다른 능력이 있어요. 세 가지를 골라 키우세요.</span></span></li>
+          <li><b><span data-l="en">Avoid the traps</span><span data-l="ko">함정 피하기</span></b><span><span data-l="en">Saws, barricades and rushers will cost you slimes.</span><span data-l="ko">톱날, 바리케이드, 돌진병에 닿으면 슬라임을 잃습니다.</span></span></li>
+          <li><b><span data-l="en">Beat the boss</span><span data-l="ko">보스 쓰러뜨리기</span></b><span><span data-l="en">Survive its attacks and blast it down to clear the stage.</span><span data-l="ko">공격을 버티고 보스를 쓰러뜨리면 스테이지 클리어!</span></span></li>
         </ol>
       </div>
     </section>
 
-    <section>
-      <div class="wrap" style="text-align:center">
-        <p style="color:var(--ink-soft)">Slime Rush is free to play and shows optional rewarded ads (watch to double your coins).<br>See our <a href="/privacy/">Privacy Policy</a> for how ads and data work.</p>
+    <section style="padding-bottom:96px">
+      <div class="wrap">
+        <p class="note">
+          <span data-l="en">Slime Rush is free to play and shows optional rewarded ads (watch one to double your coins). See our <a href="/privacy/">Privacy Policy</a> for how ads and data work.</span>
+          <span data-l="ko">슬라임 러시는 무료 게임이며, 원할 때만 보는 보상형 광고(코인 2배)가 있습니다. 광고와 데이터 처리 방식은 <a href="/privacy/">개인정보처리방침</a>에서 확인하세요.</span>
+        </p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© 2026 MatthewsGem</span>
-      <nav>
-        <a href="/">Home</a>
-        <a href="/privacy/">Privacy Policy</a>
-        <a href="/#contact">Contact</a>
-      </nav>
+      <div>
+        <a class="brand" href="/"><img src="/assets/logo.svg" alt=""><span>MatthewsGem</span></a>
+        <p><span data-l="en">Independent game studio.</span><span data-l="ko">인디 게임 스튜디오.</span> © <span data-year>2026</span> MatthewsGem</p>
+      </div>
+      <div>
+        <h4><span data-l="en">Games</span><span data-l="ko">게임</span></h4>
+        <nav data-game-links aria-label="Games"></nav>
+      </div>
+      <div>
+        <h4><span data-l="en">Studio</span><span data-l="ko">스튜디오</span></h4>
+        <nav aria-label="Studio">
+          <a href="/#studio"><span data-l="en">About</span><span data-l="ko">소개</span></a>
+          <a href="/#contact"><span data-l="en">Contact</span><span data-l="ko">문의</span></a>
+          <a href="/privacy/"><span data-l="en">Privacy Policy</span><span data-l="ko">개인정보처리방침</span></a>
+        </nav>
+      </div>
     </div>
   </footer>
+
+  <script src="/assets/games.js"></script>
+  <script src="/assets/site.js"></script>
 </body>
 </html>
