@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,15 +7,16 @@
   <meta name="description" content="Privacy Policy for all games published by MatthewsGem, including Slime Rush.">
   <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css">
+  <script>(function(){var l;try{l=localStorage.getItem("mg-lang")}catch(e){}if(!l)l=(navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en";document.documentElement.dataset.lang=l;document.documentElement.lang=l;})();</script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="/"><img src="/assets/logo.svg" alt="">MatthewsGem</a>
-      <nav class="nav">
-        <a href="/#games">Games</a>
-        <a href="/#about">About</a>
-        <a href="/privacy/" aria-current="page">Privacy</a>
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="MatthewsGem"><span>MatthewsGem</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/#games"><span data-l="en">Games</span><span data-l="ko">게임</span></a>
+        <a href="/#studio"><span data-l="en">Studio</span><span data-l="ko">스튜디오</span></a>
+        <a href="/#contact"><span data-l="en">Contact</span><span data-l="ko">문의</span></a>
       </nav>
     </div>
   </header>
@@ -163,14 +164,26 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© 2026 MatthewsGem</span>
-      <nav>
-        <a href="/">Home</a>
-        <a href="/games/slimerush/">Slime Rush</a>
-        <a href="/privacy/">Privacy Policy</a>
-      </nav>
+      <div>
+        <a class="brand" href="/"><img src="/assets/logo.svg" alt=""><span>MatthewsGem</span></a>
+        <p><span data-l="en">Independent game studio.</span><span data-l="ko">인디 게임 스튜디오.</span> © <span data-year>2026</span> MatthewsGem</p>
+      </div>
+      <div>
+        <h4><span data-l="en">Games</span><span data-l="ko">게임</span></h4>
+        <nav data-game-links aria-label="Games"></nav>
+      </div>
+      <div>
+        <h4><span data-l="en">Studio</span><span data-l="ko">스튜디오</span></h4>
+        <nav aria-label="Studio">
+          <a href="/#studio"><span data-l="en">About</span><span data-l="ko">소개</span></a>
+          <a href="/#contact"><span data-l="en">Contact</span><span data-l="ko">문의</span></a>
+          <a href="/privacy/" aria-current="page"><span data-l="en">Privacy Policy</span><span data-l="ko">개인정보처리방침</span></a>
+        </nav>
+      </div>
     </div>
   </footer>
+  <script src="/assets/games.js"></script>
+  <script src="/assets/site.js"></script>
   <script>
     // 언어 탭: 보고 있는 구역에 맞춰 강조
     const tabs = document.querySelectorAll('.lang-switch a');
